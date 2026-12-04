@@ -1,0 +1,17 @@
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.log
+.vs/
+obj/
+x64/
+Debug/
+Release/
+*.aps
+*.ncb
