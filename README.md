@@ -1,6 +1,6 @@
 # roblox-external
 
-external overlay base for roblox. pretty shitcoded and nothing special, just a base to build on or learn from. the cool part is it auto-fetches offsets from [imtheo.lol](https://offsets.imtheo.lol) so it updates itself when roblox updates, no need to manually find new offsets every patch.
+external base for roblox. pretty shitcoded and nothing special, just a base to build on or learn from. auto-fetches offsets from [imtheo.lol](https://offsets.imtheo.lol) so it updates itself when roblox updates, no need to manually find new offsets every patch.
 
 made for learning and research purposes. if you're trying to understand how external overlays, memory reading, or world-to-screen projection works, this is a decent starting point.
 
